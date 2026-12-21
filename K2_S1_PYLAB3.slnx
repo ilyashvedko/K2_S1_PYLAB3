@@ -1,0 +1,14 @@
+<Solution>
+  <Project Path="K2_S1_PYLAB3.1/K2_S1_PYLAB3.1.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="86ab0295-e2ef-430d-8511-6e29a57e8eb9">
+    <Build Project="false" />
+  </Project>
+  <Project Path="K2_S1_PYLAB3.2/K2_S1_PYLAB3.2.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="6a59c6f6-a2ed-4f1f-b040-8f04db409928">
+    <Build Project="false" />
+  </Project>
+  <Project Path="K2_S1_PYLAB3.3/K2_S1_PYLAB3.3.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="75220987-aa07-4117-9100-f1ff265049c4">
+    <Build Project="false" />
+  </Project>
+  <Project Path="K2_S1_PYLAB3/K2_S1_PYLAB3.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="89f5fb20-2665-4e9f-bef1-6c3c33fea596">
+    <Build Project="false" />
+  </Project>
+</Solution>
